@@ -1,0 +1,49 @@
+\chapter{Cel i zakres pracy}
+
+\section{Cel pracy}
+Głównym celem pracy jest zaprojektowanie oraz implementacja systemu opartego na 
+sztucznej inteligencji, który automatycznie zlicza liczbę odcinków linii na 
+obrazach zaszumionych. Projekt ma na celu pokazanie skuteczności konwolucyjnych 
+sieci neuronowych (CNN) w rozwiązywaniu problemów regresji wizyjnej, gdzie wynikiem 
+nie jest klasa obiektu, lecz konkretna wartość liczbowa odpowiadająca liczbie 
+wykrytych elementów.
+
+\section{Cele szczegółowe}
+W~ramach realizacji celu głównego wyznaczono następujące cele szczegółowe:
+\begin{itemize}
+    \item Opracowanie algorytmu generowania danych: Stworzenie środowiska do generowania 
+          syntetycznych obrazów treningowych o rozdzielczości 320x240 px, zawierających 
+          losowo rozmieszczone odcinki o zmiennej geometrii,
+    \item Modelowanie architektury CNN: Dobór odpowiedniej liczby warstw konwolucyjnych i 
+          poolingowych w celu optymalnej ekstrakcji cech przy jednoczesnej redukcji szumu 
+          informacyjnego,
+    \item Optymalizacja procesu uczenia: Dobór funkcji straty (MSE) oraz parametrów 
+          optymalizatora, które pozwolą na minimalizację błędu estymacji liczby 
+          odcinków,
+    \item Analiza odporności: Weryfikacja działania modelu w warunkach występowania 
+          przecięć linii oraz szumu typu „sól i pieprz”.
+\end{itemize}
+
+
+\section{Zakres pracy}
+Zakres projektu obejmuje pełen cykl życia systemu AI:
+\begin{itemize}
+    \item Faza przygotowania danych: Implementacja skryptu w języku Python 
+          z wykorzystaniem biblioteki OpenCV do tworzenia zbiorów danych 
+          (obrazów i etykiet CSV),
+    \item Faza projektowa: Definicja modelu sieci w bibliotece PyTorch 
+          oraz przygotowanie potoku danych (DataLoader),
+    \item Faza implementacyjna: Napisanie kodu trenującego, procesu 
+          walidacji oraz skryptu do predykcji na nowych obrazach,
+    \item Faza testowa: Przeprowadzenie serii testów na danych, których 
+          sieć nie widziała podczas treningu, w celu oceny błędu średniokwadratowego.
+\end{itemize}
+
+\section{Struktura pracy}
+Praca została podzielona na logiczne etapy odzwierciedlające postęp techniczny:
+\begin{itemize}
+    \item Rozdział 2 opisuje problematykę zliczania obiektów w wizji komputerowej.
+    \item Rozdział 3 zawiera analizę wymagań funkcjonalnych oraz projekt architektury rozwiązania.
+    \item Rozdział 4 skupia się na detalach implementacyjnych, użytych narzędziach (VSC, PyTorch, OpenCV) oraz strukturze kodu.
+    \item Rozdział 5 prezentuje wyniki testów, wykresy funkcji straty oraz analizę przypadków brzegowych.
+\end{itemize}

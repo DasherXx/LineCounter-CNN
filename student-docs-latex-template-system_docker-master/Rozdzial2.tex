@@ -1,0 +1,33 @@
+\chapter{Problematyka projektu}
+Rozdział przedstawia problem projektowy związany z automatycznym zliczaniem obiektów 
+liniowych na obrazach cyfrowych oraz trudnościami w zapewnieniu wysokiej precyzji 
+algorytmu w warunkach zaszumienia. Kluczowym wyzwaniem jest opracowanie powtarzalnego 
+procesu generowania danych syntetycznych oraz stworzenie modelu, który poprawnie interpretuje 
+punkty przecięcia linii.
+
+\section{Opis problemu}
+W praktyce systemów wizyjnych często występują rozbieżności w interpretacji obiektów nakładających 
+się lub przecinających, co skutkuje błędami w zliczaniu, różnicami w wynikach estymacji lub brakiem 
+odporności na zakłócenia tła. Problemem jest również złożoność obrazu zaszumionego, wymagającego 
+od algorytmu odróżnienia istotnych cech geometrycznych od artefaktów (szum „sól i pieprz”). 
+Projekt ma na celu uproszczenie tego procesu oraz zapewnienie powtarzalności wyników poprzez 
+zastosowanie głębokich sieci neuronowych.
+
+\section{Cel i zakres pracy}
+Głównym celem projektu jest przygotowanie rozwiązania, które umożliwia automatyczną ekstrakcję liczby 
+odcinków z obrazu w zdefiniowanym środowisku programistycznym oraz dostarcza prosty mechanizm generowania 
+zróżnicowanych zbiorów treningowych. Zakres obejmuje analizę wymagań, stworzenie generatora 
+obrazów o rozdzielczości 320x240 px, implementację architektury sieci neuronowej oraz weryfikację 
+skuteczności działania rozwiązania.
+
+
+\section{Pytania badawcze}
+W~ramach projektu sformułowano następujące pytania:
+\begin{itemize}
+	\item W jaki sposób zaprojektować architekturę sieci neuronowej, aby skutecznie filtrowała 
+		  szum typu „sól i pieprz” bez utraty informacji o cienkich liniach?
+	\item Jak zdefiniować proces generowania danych syntetycznych, aby zapewnić 
+		  wysoką powtarzalność wyników przy jednoczesnym zachowaniu losowości cech geometrycznych odcinków?
+	\item Jakie wymagania funkcjonalne i niefunkcjonalne w zakresie przygotowania zbiorów 
+		  danych są kluczowe dla uzyskania niskiego błędu regresji w procesie zliczania obiektów?
+\end{itemize}
